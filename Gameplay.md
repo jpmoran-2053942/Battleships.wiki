@@ -1,4 +1,4 @@
-** How to play
+## How to play
 
  *Number of players – 2*
 
@@ -9,7 +9,7 @@ Once all the locations of any one ship is filled in red, it will be sunk. The sc
 Once a player sinks all five ships of his/her opponent he/she wins the game!
 
 
-**Mechanics
+## Mechanics
 
 The player can chose a location to hit by selected a grid square and clicking the “attack” button and the player can chose which ships to attack from.
 When a ships attacks its attack sounds will be played and if a hit occurs “cheering” sounds will be played 
