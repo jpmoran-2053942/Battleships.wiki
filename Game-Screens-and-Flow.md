@@ -30,4 +30,6 @@ Before the user can play the game, they must first setup the game in the game se
 
 The program remains in the main play screen until a player wins or quits. If the player quits, they are returned to the main menu. The indicate winner screen is shown once a player wins. From here the player can select to play again or return to the main menu.
 
+# Gameflow Diagram
+
 ![Gameflow image](https://github.com/jpmoran-2053942/Battleships/blob/master/gameflow.png)
