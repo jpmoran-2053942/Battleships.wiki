@@ -1,1 +1,1 @@
-This is a footer?
+<a href="https://github.com/jpmoran-2053942/Battleships/wiki">Home</a>
