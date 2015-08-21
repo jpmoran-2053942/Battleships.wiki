@@ -14,6 +14,10 @@ Once a player sinks all five ships of his/her opponent he/she wins the game!
 
 ## Mechanics
 
+Each player has only one turn even if the player gets a hit.
+
+After a player has chosen a grid square the player is being given the option from which ship to attach and which weapon to use (lasers, missiles etc)	
+
 The player can chose a location to hit by selected a grid square and clicking the “attack” button and the player can chose which ships to attack from.
 
 When a ships attacks its attack sounds will be played and if a hit occurs “cheering” sounds will be played 
